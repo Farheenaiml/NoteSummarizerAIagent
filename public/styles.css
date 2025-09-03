@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #f5f1e9; /* soft beige */
+  color: #5a3e1b; /* rich brown */
+  margin: 0;
+  padding: 50px 20px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #fff9f0;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(90, 62, 27, 0.15);
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 2.8rem;
+  margin-bottom: 30px;
+  color: #6a4826;
+  letter-spacing: 1.2px;
+  text-shadow: 1px 1px 3px #d9c7b1;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+textarea {
+  width: 100%;
+  height: 180px;
+  border-radius: 12px;
+  border: 2px solid #d5c4a1;
+  padding: 15px 20px;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  resize: vertical;
+  box-shadow: inset 2px 2px 6px #f4ecd8;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  font-family: 'Roboto', sans-serif;
+}
+
+textarea::placeholder {
+  font-style: italic;
+  color: #a18656;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #a67c00;
+  box-shadow: inset 0 0 10px #a67c00;
+}
+
+button {
+  background-color: #6a4826;
+  color: #f5f1e9;
+  border: none;
+  padding: 16px 45px;
+  margin-top: 25px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.35s ease, transform 0.25s ease;
+  box-shadow: 0 6px 15px rgba(106, 72, 38, 0.4);
+  letter-spacing: 1.1px;
+}
+
+button:hover {
+  background-color: #855e28;
+  transform: scale(1.05);
+}
+
+button:active {
+  background-color: #5c3e14;
+  transform: scale(0.95);
+}
+
+p {
+  margin-top: 20px;
+  background: #fff3e1;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #c8b181;
+  font-size: 1rem;
+  white-space: pre-wrap;
+  text-align: left;
+  box-shadow: 1px 1px 5px #e6d8b3;
+  line-height: 1.6;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  textarea {
+    height: 150px;
+  }
+
+  button {
+    padding: 14px 30px;
+    font-size: 1rem;
+  }
+}
